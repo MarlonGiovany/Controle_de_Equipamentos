@@ -1,0 +1,47 @@
+[
+    {
+        "marca": "LENOVO",
+        "modelo": "IDEAPAD",
+        "serie": "123456",
+        "inf": "2569",
+        "local": "CIRURGIA",
+        "status": "OK",
+        "historico": []
+    },
+    {
+        "marca": "ACER",
+        "modelo": "ASPIRE5",
+        "serie": "78945",
+        "inf": "8974",
+        "local": "RENASCENÇA",
+        "status": "OK",
+        "historico": []
+    },
+    {
+        "marca": "DELL",
+        "modelo": "OPITIPLEX3080",
+        "serie": "569874",
+        "inf": "1245",
+        "local": "RENASCENÇA",
+        "status": "OK",
+        "historico": []
+    },
+    {
+        "marca": "DELL",
+        "modelo": "OPITIPLEX3080",
+        "serie": "5879654",
+        "inf": "3069",
+        "local": "IGC",
+        "status": "OK",
+        "historico": []
+    },
+    {
+        "marca": "ACER",
+        "modelo": "ASPIRE",
+        "serie": "15897",
+        "inf": "8596",
+        "local": "INFORLINK",
+        "status": "OK",
+        "historico": []
+    }
+]
